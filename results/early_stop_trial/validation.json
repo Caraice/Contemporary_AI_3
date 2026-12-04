@@ -1,0 +1,13 @@
+{
+  "pretrained_crop_flip_ce": {
+    "epoch": 7,
+    "loss": 0.435055419921875,
+    "accuracy": 0.8592,
+    "epochs_run": 9,
+    "stop": "early",
+    "pretrained": true,
+    "augmentation": "crop_flip",
+    "label_smoothing": 0.0,
+    "parameters": 1528106
+  }
+}

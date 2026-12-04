@@ -1,0 +1,23 @@
+{
+  "plain": {
+    "epoch": 24,
+    "loss": 0.488295751953125,
+    "accuracy": 0.8808,
+    "parameters": 653146,
+    "seconds": 243.49641330121085
+  },
+  "augmented": {
+    "epoch": 23,
+    "loss": 0.3105238525390625,
+    "accuracy": 0.9032,
+    "parameters": 653146,
+    "seconds": 242.91591839911416
+  },
+  "attention": {
+    "epoch": 23,
+    "loss": 0.2884479736328125,
+    "accuracy": 0.91,
+    "parameters": 665620,
+    "seconds": 250.0106909009628
+  }
+}

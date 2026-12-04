@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 42,
+  "batch_size": 256,
+  "max_epochs": 10,
+  "patience": 2,
+  "minimum_accuracy_gain": 0.003,
+  "image_size": 64
+}

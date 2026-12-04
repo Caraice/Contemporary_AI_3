@@ -1,0 +1,46 @@
+{
+  "random_crop_flip_ce": {
+    "epoch": 10,
+    "loss": 0.73953466796875,
+    "accuracy": 0.7326,
+    "epochs_run": 10,
+    "stop": "max_epochs",
+    "pretrained": false,
+    "augmentation": "crop_flip",
+    "label_smoothing": 0.0,
+    "parameters": 1528106
+  },
+  "pretrained_crop_flip_ce": {
+    "epoch": 10,
+    "loss": 0.401260595703125,
+    "accuracy": 0.8804,
+    "epochs_run": 10,
+    "stop": "max_epochs",
+    "pretrained": true,
+    "augmentation": "crop_flip",
+    "label_smoothing": 0.0,
+    "parameters": 1528106
+  },
+  "pretrained_flip_ce": {
+    "epoch": 10,
+    "loss": 0.59427265625,
+    "accuracy": 0.8718,
+    "epochs_run": 10,
+    "stop": "max_epochs",
+    "pretrained": true,
+    "augmentation": "flip",
+    "label_smoothing": 0.0,
+    "parameters": 1528106
+  },
+  "pretrained_crop_flip_smooth": {
+    "epoch": 10,
+    "loss": 0.41351767578125,
+    "accuracy": 0.8802,
+    "epochs_run": 10,
+    "stop": "max_epochs",
+    "pretrained": true,
+    "augmentation": "crop_flip",
+    "label_smoothing": 0.1,
+    "parameters": 1528106
+  }
+}

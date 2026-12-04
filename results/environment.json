@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "numpy": "2.5.2",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "precision": "AMP FP16",
+  "seed": 42,
+  "batch_size": 256,
+  "epochs": 24
+}

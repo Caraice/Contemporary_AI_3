@@ -1,0 +1,82 @@
+{
+  "model": "attention",
+  "epoch": 23,
+  "loss": 0.3143761962890625,
+  "accuracy": 0.8973,
+  "correct": 8973,
+  "test_count": 10000,
+  "per_class_accuracy": {
+    "airplane": 0.92,
+    "automobile": 0.957,
+    "bird": 0.847,
+    "cat": 0.798,
+    "deer": 0.893,
+    "dog": 0.845,
+    "frog": 0.929,
+    "horse": 0.907,
+    "ship": 0.942,
+    "truck": 0.935
+  },
+  "top_confusions": [
+    {
+      "true": "dog",
+      "predicted": "cat",
+      "count": 92
+    },
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 88
+    },
+    {
+      "true": "bird",
+      "predicted": "deer",
+      "count": 36
+    },
+    {
+      "true": "bird",
+      "predicted": "airplane",
+      "count": 33
+    },
+    {
+      "true": "truck",
+      "predicted": "automobile",
+      "count": 33
+    },
+    {
+      "true": "ship",
+      "predicted": "airplane",
+      "count": 31
+    },
+    {
+      "true": "cat",
+      "predicted": "bird",
+      "count": 30
+    },
+    {
+      "true": "horse",
+      "predicted": "dog",
+      "count": 30
+    },
+    {
+      "true": "deer",
+      "predicted": "cat",
+      "count": 29
+    },
+    {
+      "true": "automobile",
+      "predicted": "truck",
+      "count": 28
+    },
+    {
+      "true": "cat",
+      "predicted": "frog",
+      "count": 28
+    },
+    {
+      "true": "bird",
+      "predicted": "cat",
+      "count": 27
+    }
+  ]
+}
